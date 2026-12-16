@@ -221,7 +221,7 @@ body {
   left: 50%;
   bottom: 3%;
   width: 40%;
-  aspect-ratio: 1.5 / 1;
+  aspect-ratio: 1 / 1;
   transform: translateX(-50%);
 }
 
