@@ -217,11 +217,11 @@ body {
 
 .forester {
   position: absolute;
-  z-index: 6;
+  z-index: 7;
   left: 50%;
   bottom: 3%;
-  width: 56%;
-  aspect-ratio: 1.3 / 1;
+  width: 40%;
+  aspect-ratio: 1.5 / 1;
   transform: translateX(-50%);
 }
 
@@ -234,8 +234,8 @@ body {
   left: 1%;
   right: 1%;
   bottom: 0;
-  height: 6%;
-  background: rgba(22, 26, 36, 0.42);
+  height: 11%;
+  background: #383e4b;
 }
 
 /* main silver mass: hood + front fenders */
@@ -531,6 +531,10 @@ body {
 
   .parking-space {
     inset: 5% 13% 0;
+  }
+
+  .forester {
+    width: 62%;
   }
 
   .cloud {
