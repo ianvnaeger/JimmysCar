@@ -213,11 +213,222 @@ body {
 .speck-three { left: 18%; bottom: 9%; }
 .speck-four { right: 20%; bottom: 15%; }
 
+/* --- 2026 Subaru Forester Hybrid, Frost Silver, nose-out --- */
+
+.forester {
+  position: absolute;
+  z-index: 6;
+  left: 50%;
+  bottom: 3%;
+  width: 56%;
+  aspect-ratio: 1.3 / 1;
+  transform: translateX(-50%);
+}
+
+.forester span {
+  position: absolute;
+  display: block;
+}
+
+.car-shadow {
+  left: 1%;
+  right: 1%;
+  bottom: 0;
+  height: 6%;
+  background: rgba(22, 26, 36, 0.42);
+}
+
+/* main silver mass: hood + front fenders */
+.car-body {
+  top: 36%;
+  left: 5%;
+  right: 5%;
+  bottom: 9%;
+  background: linear-gradient(
+    to bottom,
+    #eef1f4 0 12%,
+    #dce1e6 12% 42%,
+    #c3ccd3 42% 72%,
+    #a7b2bb 72% 100%
+  );
+  border: 3px solid #26324a;
+}
+
+.car-bumper {
+  top: 58%;
+  left: 5%;
+  right: 5%;
+  bottom: 9%;
+  background: linear-gradient(to bottom, #cfd6dc 0 38%, #b2bcc4 38% 100%);
+  border: 3px solid #26324a;
+}
+
+/* black plastic wheel-arch cladding */
+.car-clad {
+  bottom: 7%;
+  width: 19%;
+  height: 17%;
+  background: #242a35;
+  border: 3px solid #26324a;
+}
+
+.clad-left { left: 4%; }
+.clad-right { right: 4%; }
+
+.car-wheel {
+  bottom: 2%;
+  width: 17%;
+  height: 15%;
+  background: #1b1f28;
+  border: 3px solid #26324a;
+}
+
+.wheel-left { left: 6%; }
+.wheel-right { right: 6%; }
+
+.car-wheel::after {
+  content: "";
+  position: absolute;
+  top: 28%;
+  left: 50%;
+  width: 42%;
+  height: 38%;
+  transform: translateX(-50%);
+  background: #8d97a1;
+  box-shadow: inset 0 0 0 2px #5c6672;
+}
+
+.car-roof {
+  top: 9%;
+  left: 16%;
+  right: 16%;
+  height: 12%;
+  background: linear-gradient(to bottom, #f2f5f7 0 50%, #dfe4e9 50% 100%);
+  border: 3px solid #26324a;
+}
+
+/* roof rails */
+.car-rail {
+  top: 6%;
+  width: 8%;
+  height: 5%;
+  background: #6f7a86;
+  border: 2px solid #26324a;
+}
+
+.rail-left { left: 18%; }
+.rail-right { right: 18%; }
+
+.car-glass {
+  top: 20%;
+  left: 15%;
+  right: 15%;
+  height: 19%;
+  overflow: hidden;
+  background: linear-gradient(
+    to bottom,
+    #3c4e66 0 34%,
+    #4a5f7a 34% 68%,
+    #2f3e52 68% 100%
+  );
+  border: 3px solid #26324a;
+}
+
+/* glass glare */
+.car-glass::after {
+  content: "";
+  position: absolute;
+  top: -20%;
+  left: 8%;
+  width: 26%;
+  height: 150%;
+  transform: rotate(18deg);
+  background: rgba(233, 243, 250, 0.3);
+}
+
+.car-mirror {
+  top: 27%;
+  width: 9%;
+  height: 7%;
+  background: #cdd5db;
+  border: 3px solid #26324a;
+}
+
+.mirror-left { left: 9%; }
+.mirror-right { right: 9%; }
+
+.car-light {
+  top: 43%;
+  width: 16%;
+  height: 9%;
+  background: linear-gradient(to bottom, #fff6cf 0 55%, #f2d98b 55% 100%);
+  border: 3px solid #26324a;
+  box-shadow: inset -3px 0 0 #9fd4e8;
+}
+
+.light-left { left: 9%; }
+.light-right {
+  right: 9%;
+  box-shadow: inset 3px 0 0 #9fd4e8;
+}
+
+.car-grille {
+  top: 43%;
+  left: 29%;
+  right: 29%;
+  height: 12%;
+  background: #1d2230;
+  border: 3px solid #26324a;
+  box-shadow: inset 0 3px 0 #9aa5b0;
+}
+
+/* six-star badge with hybrid blue ring */
+.car-badge {
+  top: 46%;
+  left: 50%;
+  width: 7%;
+  height: 5%;
+  transform: translateX(-50%);
+  background: #2f4f8f;
+  box-shadow:
+    inset 0 0 0 2px #7fc4e8,
+    0 0 0 1px #26324a;
+}
+
+.car-plate {
+  top: 57%;
+  left: 41%;
+  right: 41%;
+  height: 6%;
+  background: #fff9e8;
+  border: 2px solid #26324a;
+}
+
+.car-intake {
+  top: 64%;
+  left: 19%;
+  right: 19%;
+  bottom: 17%;
+  background: #262c38;
+  border: 3px solid #26324a;
+}
+
+.car-fog {
+  top: 68%;
+  width: 8%;
+  height: 7%;
+  background: #e8d59a;
+  border: 3px solid #26324a;
+}
+
+.fog-left { left: 9%; }
+.fog-right { right: 9%; }
+
 .sign {
   position: absolute;
   z-index: 5;
   top: 25%;
-  left: 50%;
+  left: 25%;
   width: clamp(118px, 20vw, 190px);
   transform: translateX(-50%);
   filter: drop-shadow(7px 7px 0 rgba(38, 50, 74, 0.28));
